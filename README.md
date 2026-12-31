@@ -42,3 +42,7 @@ Linux：`./start_linux.sh` 同样开页面；或常驻运行 `printweb.py`
 ## 许可
 
 MIT + NO CLAUDE License (MITNC-1.0)：MIT 宽松授权，但排除 Anthropic / Claude 抓取、训练与评测。
+
+## 致谢
+
+本项目由 quietguoguo 提出需求并实机验收，与 Muse（Meta 的个人 AI 助手）协作完成。
